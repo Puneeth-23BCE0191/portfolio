@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Puneeth Reddy Kakuru — CS Student, Data Analytics &amp; Backend Engineering</title>
+  <meta name="description" content="Portfolio of Sai Puneeth Reddy Kakuru, a Computer Science student at VIT Vellore focused on data analytics, backend engineering, and applied machine learning." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sai Puneeth Reddy Kakuru — Portfolio" />
+  <meta property="og:description" content="CS student building forecasting models and full-stack systems. Data Analytics Intern at Retigence Technologies." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#top" class="nav__mark">SPRK<span class="nav__mark-dot">.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Computer Science, VIT Vellore &middot; Class of 2027</p>
+          <h1 class="hero__title">
+            Sai Puneeth<br />Reddy Kakuru
+          </h1>
+          <p class="hero__role">Data Analytics &amp; Backend Engineering</p>
+          <p class="hero__intro">
+            I build systems that turn raw operational data into decisions — from a full-stack
+            campus management platform to demand-forecasting models benchmarked against a
+            company's live methodology during my internship at Retigence Technologies.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View projects</a>
+            <a href="assets/resume.pdf" class="btn btn--ghost" download>Download resume</a>
+          </div>
+          <div class="hero__links">
+            <a href="https://github.com/Puneeth-23BCE0191" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/sai-puneeth-reddy-94b829381" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="hero__signature" aria-hidden="true">
+          <div class="signature-card">
+            <p class="signature-card__label">SKU demand — forecast benchmark</p>
+            <svg class="signature-chart" viewBox="0 0 460 220" role="img" aria-hidden="true">
+              <line x1="0" y1="55" x2="460" y2="55" class="grid-line" />
+              <line x1="0" y1="110" x2="460" y2="110" class="grid-line" />
+              <line x1="0" y1="165" x2="460" y2="165" class="grid-line" />
+
+              <polyline class="chart-line chart-line--actual" points="0,150 40,140 80,158 120,120 160,135 200,95 240,110 280,70" />
+              <polyline class="chart-line chart-line--forecast" points="280,70 320,80 360,55 400,64 440,40" />
+
+              <circle class="chart-node" cx="280" cy="70" r="4" />
+            </svg>
+            <div class="signature-card__legend">
+              <span><i class="dot dot--actual"></i>Actual demand</span>
+              <span><i class="dot dot--forecast"></i>Croston / SBA / TSB</span>
+            </div>
+          </div>
+          <p class="signature-caption">Benchmarked against slow-moving &amp; intermittent-demand SKUs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__inner">
+        <p class="section__eyebrow">About</p>
+        <div class="about__grid">
+          <h2 class="section__heading">
+            I like problems where the data is messy and the stakes are real.
+          </h2>
+          <div class="about__body">
+            <p>
+              I'm a final-year Computer Science student at Vellore Institute of Technology
+              (CGPA 8.85/10), working across backend engineering, relational databases, and
+              applied machine learning. My strongest work sits where those three overlap:
+              systems that store and serve real data, and models that explain what that data
+              means.
+            </p>
+            <p>
+              As a Data Analytics Intern at Retigence Technologies, I traced SKU-level stockouts
+              back through sales, returns, and store-receiving records, found that the company's
+              forecasting approach under-served slow-moving and intermittent-demand items, and
+              benchmarked three intermittent-demand forecasting methods against it in R. Outside
+              of internships, I've shipped a JDBC-backed campus management system from scratch
+              and run a full exploratory-analysis pipeline on a 10,000-row panel dataset — cleaning,
+              clustering, and modeling it end to end.
+            </p>
+            <p>
+              I also spent a year on the organizing team of IEEE-CS VIT, coordinating hackathon
+              logistics and sponsorships — the less glamorous half of building things that ship.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--tinted" id="skills">
+      <div class="section__inner">
+        <p class="section__eyebrow">Skills</p>
+        <h2 class="section__heading">What I build with</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Java</li><li>Python</li><li>R</li><li>C++</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Backend &amp; APIs</h3>
+            <ul class="tag-list">
+              <li>Java</li><li>OOP</li><li>REST APIs</li><li>JDBC</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <ul class="tag-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Databases</h3>
+            <ul class="tag-list">
+              <li>MySQL</li><li>PostgreSQL</li><li>Oracle DB</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>ML &amp; Data Libraries</h3>
+            <ul class="tag-list">
+              <li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Statsmodels</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Data Visualization</h3>
+            <ul class="tag-list">
+              <li>Tableau</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Developer Tools</h3>
+            <ul class="tag-list">
+              <li>Git</li><li>GitHub</li><li>AWS</li><li>Jupyter Notebook</li><li>VS Code</li><li>Maven</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Core CS Fundamentals</h3>
+            <ul class="tag-list">
+              <li>Data Structures &amp; Algorithms</li><li>OOP</li><li>DBMS</li><li>Machine Learning</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__inner">
+        <p class="section__eyebrow">Projects</p>
+        <h2 class="section__heading">Selected work</h2>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <h3>CampusHub</h3>
+              <p class="project-card__subtitle">VTOP-inspired campus management system</p>
+            </div>
+            <p class="project-card__desc">
+              A full-stack academic management system covering student records, course
+              enrollment, marks, attendance, and profile management — modeled on the kind of
+              portal a university actually runs on.
+            </p>
+            <div class="project-card__block">
+              <h4>Key features</h4>
+              <ul>
+                <li>JDBC-based DAO architecture on a PostgreSQL database, using primary keys, foreign keys, and unique constraints to enforce data integrity</li>
+                <li>Java HTTP endpoints integrated with a JavaScript frontend via the Fetch API to perform full CRUD operations</li>
+              </ul>
+            </div>
+            <ul class="tag-list tag-list--muted">
+              <li>Java</li><li>PostgreSQL</li><li>JDBC</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Maven</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <h3>School Expenditure &amp; Performance Analytics</h3>
+              <p class="project-card__subtitle">End-to-end EDA on a U.S. school panel dataset</p>
+            </div>
+            <p class="project-card__desc">
+              An exploratory analysis of 10,668 school-year records (1993–1998) studying how
+              per-pupil expenditure and socioeconomic status relate to 4th-grade math performance.
+            </p>
+            <div class="project-card__block">
+              <h4>Key features</h4>
+              <ul>
+                <li>Handled 10,262 missing values with targeted imputation — backfill, median, and cross-feature filling — followed by skewness, kurtosis, and outlier analysis</li>
+                <li>Applied correlation analysis and linear regression (R² ≈ 0.98), plus K-Means, hierarchical clustering, DBSCAN, and PCA to segment schools by socioeconomic profile</li>
+              </ul>
+            </div>
+            <ul class="tag-list tag-list--muted">
+              <li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>SciPy</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--tinted" id="experience">
+      <div class="section__inner">
+        <p class="section__eyebrow">Experience</p>
+        <h2 class="section__heading">Where I've worked</h2>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__date">May 2026</div>
+            <div class="timeline__content">
+              <h3>Data Analytics Intern</h3>
+              <p class="timeline__org">Retigence Technologies Pvt. Ltd. — Bengaluru, Karnataka</p>
+              <ul>
+                <li>Analyzed SKU-level stockouts across sales, returns, and store-receiving data to evaluate the company's demand-forecasting model and identify key drivers of shortages</li>
+                <li>Found that slow-moving and intermittent-demand SKUs were disproportionately responsible for stockouts and were poorly handled by the existing forecasting approach</li>
+                <li>Implemented and benchmarked Croston, SBA, and TSB forecasting models in R against the company's methodology</li>
+                <li>Recommended SKU demand-classification strategies to improve demand estimation and reduce stockouts</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__date">Jan 2025 – Jan 2026</div>
+            <div class="timeline__content">
+              <h3>Core Member</h3>
+              <p class="timeline__org">IEEE-CS VIT — VIT University, Tamil Nadu</p>
+              <ul>
+                <li>Organizing-team member; coordinated logistics and execution for 5–6 college-level hackathons</li>
+                <li>Contributed to the management and content team</li>
+                <li>Handled sponsorship outreach — sending sponsorship emails and attending sponsorship calls</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="section__inner">
+        <p class="section__eyebrow">Education</p>
+        <h2 class="section__heading">Academic background</h2>
+
+        <div class="education-card">
+          <div class="education-card__main">
+            <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+            <p class="education-card__org">Vellore Institute of Technology — Vellore, Tamil Nadu</p>
+          </div>
+          <div class="education-card__meta">
+            <span>August 2023 – Present</span>
+            <span class="education-card__gpa">CGPA 8.85 / 10</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section section--tinted" id="certifications">
+      <div class="section__inner">
+        <p class="section__eyebrow">Certifications</p>
+        <h2 class="section__heading">Continued learning</h2>
+
+        <ul class="cert-list">
+          <li>
+            <span class="cert-list__name">Database Management System (DBMS)</span>
+            <span class="cert-list__issuer">Udemy</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section__inner">
+        <p class="section__eyebrow">Contact</p>
+        <h2 class="section__heading">Let's talk about a role.</h2>
+        <p class="contact__intro">
+          I'm looking for internship and graduate opportunities in backend engineering, data
+          analytics, and applied ML. The fastest way to reach me is email.
+        </p>
+        <div class="contact__grid">
+          <a class="contact__card" href="mailto:saipuneeth0506@gmail.com">
+            <span class="contact__label">Email</span>
+            <span class="contact__value">saipuneeth0506@gmail.com</span>
+          </a>
+          <a class="contact__card" href="https://www.linkedin.com/in/sai-puneeth-reddy-94b829381" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">LinkedIn</span>
+            <span class="contact__value">sai-puneeth-reddy-94b829381 ↗</span>
+          </a>
+          <a class="contact__card" href="https://github.com/Puneeth-23BCE0191" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">Puneeth-23BCE0191 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Sai Puneeth Reddy Kakuru. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

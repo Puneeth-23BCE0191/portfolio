@@ -1,0 +1,8 @@
+Add your resume PDF to this folder and name it exactly:
+
+  resume.pdf
+
+So the final path is: assets/resume.pdf
+
+The "Download resume" button in the hero section already points to this path —
+once the file is here, delete this text file.
